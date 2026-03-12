@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbie Lacee | Premium Wig Installs & Glamour</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --barbie-pink: #FF1493;
+            --deep-black: #0A0A0A;
+            --glass: rgba(255, 20, 147, 0.1);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--deep-black);
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        .oswald { font-family: 'Oswald', sans-serif; }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255, 20, 147, 0.2);
+        }
+
+        /* Hero Slider */
+        .slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            background-size: cover;
+            background-position: center;
+        }
+        .slide.active { opacity: 1; }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.8));
+        }
+
+        /* Custom Pink Glow */
+        .pink-glow:hover {
+            box-shadow: 0 0 20px rgba(255, 20, 147, 0.6);
+        }
+
+        /* Fixed WhatsApp CTA */
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            background: #25D366;
+            padding: 15px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        /* Logo Font */
+        .barbie-logo {
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 2px;
+            background: linear-gradient(to right, #FF1493, #FF69B4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        /* Lightbox */
+        #lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.95);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="glass fixed w-full z-50 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <span class="barbie-logo text-2xl uppercase">Barbie Lacee</span>
+        </div>
+        <div class="hidden md:flex gap-8 text-[11px] uppercase tracking-[3px] font-bold">
+            <a href="#home" class="hover:text-[#FF1493] transition">Home</a>
+            <a href="#services" class="hover:text-[#FF1493] transition">Services</a>
+            <a href="#portfolio" class="hover:text-[#FF1493] transition">Portfolio</a>
+            <a href="#contact" class="hover:text-[#FF1493] transition">Contact</a>
+        </div>
+        <a href="https://wa.me/48729691038" class="bg-[#FF1493] text-white px-6 py-2 text-[10px] font-bold uppercase tracking-wider rounded-sm pink-glow">
+            Book Now
+        </a>
+    </nav>
+
+    <section id="home" class="relative h-screen w-full overflow-hidden">
+        <div id="slider">
+            <div class="slide active" style="background-image: url('https://i.imgur.com/lGvtrkc.jpeg');"></div>
+            <div class="slide" style="background-image: url('https://i.imgur.com/mbMzbkO.jpeg');"></div>
+            <div class="slide" style="background-image: url('https://i.imgur.com/RWEWB3N.png');"></div>
+        </div>
+        
+        <div class="hero-overlay absolute inset-0 flex items-center justify-center">
+            <div class="text-center px-4">
+                <span class="text-[#FF1493] uppercase tracking-[8px] text-xs mb-4 block animate-pulse">Warsaw's Elite Hair Sanctuary</span>
+                <h1 class="oswald text-5xl md:text-8xl font-bold leading-tight mb-8">SLAY LIKE A <br><span class="text-[#FF1493]">BARB.</span></h1>
+                <div class="flex flex-col md:flex-row gap-4 justify-center mt-10">
+                    <a href="https://wa.me/48729691038" class="bg-[#FF1493] text-white py-4 px-10 oswald uppercase tracking-widest hover:bg-white hover:text-black transition duration-500">
+                        WhatsApp Booking
+                    </a>
+                    <a href="https://www.instagram.com/reel/C15kw-CPuQQ/" target="_blank" class="border border-white/30 backdrop-blur-md text-white py-4 px-10 oswald uppercase tracking-widest hover:border-[#FF1493] transition duration-500">
+                        Watch Latest Slay
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-white py-12 px-6 flex flex-wrap justify-around gap-8 text-black border-y-4 border-[#FF1493]">
+        <div class="text-center">
+            <span class="block oswald text-4xl font-bold">500+</span>
+            <span class="text-[10px] uppercase tracking-widest font-bold opacity-60">Barbs Slapped</span>
+        </div>
+        <div class="text-center">
+            <span class="block oswald text-4xl font-bold">100%</span>
+            <span class="text-[10px] uppercase tracking-widest font-bold opacity-60">Seamless Lace</span>
+        </div>
+        <div class="text-center">
+            <span class="block oswald text-4xl font-bold">DIASPORA</span>
+            <span class="text-[10px] uppercase tracking-widest font-bold opacity-60">Friendly Payments</span>
+        </div>
+    </div>
+
+    <section id="services" class="py-24 px-8 max-w-7xl mx-auto">
+        <h2 class="oswald text-3xl mb-16 text-center tracking-widest uppercase italic">The Barbie <span class="text-[#FF1493]">Menu</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="bg-[#111] p-8 border-l-2 border-[#FF1493] hover:bg-[#1a1a1a] transition cursor-pointer group">
+                <h3 class="oswald text-xl mb-4 group-hover:text-[#FF1493]">The Signature Install</h3>
+                <p class="text-gray-400 text-sm leading-loose">Precision melting, bleaching of knots, and seamless plucking for that 'growing from scalp' look.</p>
+            </div>
+            <div class="bg-[#111] p-8 border-l-2 border-[#FF1493] hover:bg-[#1a1a1a] transition cursor-pointer group">
+                <h3 class="oswald text-xl mb-4 group-hover:text-[#FF1493]">Wig Revamp</h3>
+                <p class="text-gray-400 text-sm leading-loose">Wash, deep condition, and restyle your old units to bring them back to factory life.</p>
+            </div>
+            <div class="bg-[#111] p-8 border-l-2 border-[#FF1493] hover:bg-[#1a1a1a] transition cursor-pointer group">
+                <h3 class="oswald text-xl mb-4 group-hover:text-[#FF1493]">Hollywood Styling</h3>
+                <p class="text-gray-400 text-sm leading-loose">Crimps, sleek bone straight, or voluminous bouncy curls for your special Warsaw events.</p>
+            </div>
+            <div class="bg-[#111] p-8 border-l-2 border-[#FF1493] hover:bg-[#1a1a1a] transition cursor-pointer group">
+                <h3 class="oswald text-xl mb-4 group-hover:text-[#FF1493]">Custom Coloring</h3>
+                <p class="text-gray-400 text-sm leading-loose">From subtle highlights to the iconic Barbie Pink, we treat and color bundles with care.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 bg-[#050505]">
+        <div class="px-8 mb-12 flex justify-between items-end">
+            <h2 class="oswald text-4xl uppercase tracking-tighter">The Barb <span class="text-[#FF1493]">Gallery</span></h2>
+            <a href="https://www.instagram.com/reel/C15kw-CPuQQ/" class="text-[#FF1493] text-xs font-bold uppercase tracking-widest border-b border-[#FF1493] pb-1">View Reels</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-2 px-2">
+            <div class="h-[500px] overflow-hidden">
+                <img src="https://i.imgur.com/lGvtrkc.jpeg" class="w-full h-full object-cover hover:scale-105 transition duration-700 cursor-pointer gallery-img">
+            </div>
+            <div class="h-[500px] overflow-hidden">
+                <img src="https://i.imgur.com/mbMzbkO.jpeg" class="w-full h-full object-cover hover:scale-105 transition duration-700 cursor-pointer gallery-img">
+            </div>
+            <div class="h-[500px] overflow-hidden">
+                <img src="https://i.imgur.com/RWEWB3N.png" class="w-full h-full object-cover hover:scale-105 transition duration-700 cursor-pointer gallery-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-8 bg-[#FF1493] text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="oswald text-5xl font-bold mb-6">READY TO JOIN THE BARB FAM?</h2>
+            <p class="oswald text-xl opacity-90 mb-10 tracking-widest">WARSAW, POLAND • DIASPORA FRIENDLY PAYMENTS</p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="tel:+48729691038" class="text-3xl font-bold hover:underline">+48 729 691 038</a>
+                <span class="hidden md:block">|</span>
+                <a href="https://wa.me/48729691038" class="bg-black text-white px-12 py-5 oswald tracking-widest uppercase hover:bg-white hover:text-black transition">Start Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/48729691038" class="wa-float">
+        <svg fill="#fff" width="30px" height="30px" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+    </a>
+
+    <footer class="py-12 text-center text-[10px] uppercase tracking-widest opacity-40 border-t border-white/5">
+        &copy; 2026 BARBIE LACEE • ALL RIGHTS RESERVED <br>
+        DEVELOPED BY <span class="text-[#FF1493]">ZIMWEBLIFY</span>
+    </footer>
+
+    <div id="lightbox">
+        <img src="" class="max-w-[90%] max-h-[90vh] border-4 border-[#FF1493]">
+    </div>
+
+    <script>
+        // Slider Logic
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        setInterval(nextSlide, 4000);
+
+        // Lightbox Logic
+        const lb = document.getElementById('lightbox');
+        const lbImg = lb.querySelector('img');
+        document.querySelectorAll('.gallery-img').forEach(img => {
+            img.addEventListener('click', () => {
+                lb.style.display = 'flex';
+                lbImg.src = img.src;
+            });
+        });
+        lb.addEventListener('click', () => lb.style.display = 'none');
+    </script>
+</body>
+</html>
